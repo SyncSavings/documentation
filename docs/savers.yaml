@@ -67,7 +67,7 @@ paths:
         '404':
           description: The Saver with the specified ID does not exist
         '400': 
-          description: The Saver is not in a state that can be updated
+          description: The Saver is not in a state that can be updated or the data sent was malformed
       tags:
         - Savers
     delete:
