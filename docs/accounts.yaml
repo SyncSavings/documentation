@@ -97,6 +97,8 @@ paths:
           description: Successfully initiated the Account closure
         '404':
           description: The Account with the specified ID does not exist
+        '400':
+          description: The Account is not active or we cannot validate the destination's account details
       tags:
         - Accounts
 components:
