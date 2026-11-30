@@ -79,7 +79,7 @@ paths:
         '404':
           description: The Saver with the specified ID does not exist
         '400':
-          description: The Saver cannot be deleted because it is not in an active state'
+          description: The Saver cannot be deleted because it is not in an active state or we cannot validate the destination's account details'
       tags:
         - Savers
 
